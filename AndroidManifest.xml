@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="me.junying.floatink" android:versionCode="6" android:versionName="1.3.1">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/>
+ <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <application android:label="浮墨" android:icon="@drawable/ink" android:allowBackup="false" android:hardwareAccelerated="true" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+ <activity android:name=".Home" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+ <activity android:name=".Grant" android:exported="false" android:excludeFromRecents="true" android:taskAffinity="me.junying.floatink.grant" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+ <service android:name=".Ink" android:exported="false" android:foregroundServiceType="specialUse|mediaProjection">
+ <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User started floating handwriting canvas over other applications"/>
+ </service></application></manifest>

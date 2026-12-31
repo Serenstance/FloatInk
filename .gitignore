@@ -1,0 +1,14 @@
+out/
+*.apk
+*.idsig
+*.p12
+*.jks
+*.keystore
+*.pem
+pwdfile
+local.properties
+.env*
+test/*.java
+*.class
+*.jar
+.DS_Store
